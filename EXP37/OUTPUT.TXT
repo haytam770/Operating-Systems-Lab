@@ -1,0 +1,41 @@
+SCAN DISK SCHEDULING SIMULATOR
+Disk tracks: 0-199
+Initial requests: 10
+
+1. Display requests
+2. Modify request
+3. Add request
+4. Set seek time per track
+5. Run SCAN scheduling
+0. Exit
+Choice: 
+Initial head position (0-199): Direction (1=Up, 0=Down): 
+SCAN SERVICE SEQUENCE
+Initial head: 100
+Initial direction: Down
+Request 5: Track 90, Arrival 0, Completion time 20
+Request 10: Track 75, Arrival 0, Completion time 50
+Request 2: Track 58, Arrival 0, Completion time 84
+Request 1: Track 55, Arrival 0, Completion time 90
+Request 3: Track 39, Arrival 0, Completion time 122
+Request 8: Track 38, Arrival 0, Completion time 124
+Request 4: Track 18, Arrival 0, Completion time 164
+Reached boundary: Track 0
+Direction reversed: Up
+Request 7: Track 150, Arrival 0, Completion time 500
+Request 6: Track 160, Arrival 0, Completion time 520
+Request 9: Track 184, Arrival 0, Completion time 568
+
+All requests completed.
+Total head movement: 284 tracks
+Seek time per track: 2
+Total seek time: 568 time units
+Final completion time: 568
+
+1. Display requests
+2. Modify request
+3. Add request
+4. Set seek time per track
+5. Run SCAN scheduling
+0. Exit
+Choice: Program terminated.
